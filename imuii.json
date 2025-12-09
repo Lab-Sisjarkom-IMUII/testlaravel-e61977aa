@@ -1,0 +1,11 @@
+{
+  "name": "testlaravel",
+  "framework": "laravel",
+  "language": "php",
+  "buildCommand": "composer install --no-dev --optimize-autoloader && npm ci && npm run build",
+  "startCommand": "php artisan serve --host=0.0.0.0 --port=8000",
+  "domain": "testlaravel",
+  "email": "d.raihan2004@gmail.com",
+  "secretKey": "imuii_f32031e9fc1742b26c380f22c6c87424a9cd7a0acee07eecac60116f749b46af",
+  "repoUrl": "https://github.com/Lab-Sisjarkom-IMUII/testlaravel-e61977aa.git"
+}
